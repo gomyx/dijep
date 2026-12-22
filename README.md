@@ -1,6 +1,6 @@
 # dijep
 
-I wrote dijep after the third time percent report in URLs broke a release; it is one Python file.
+With a default limit of 5257 findings, dijep runs percent report checks on URLs and prints findings you can diff; it is plain Python with no dependencies.
 
 dijep - percent report for URLs, in Python
 
